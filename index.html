@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade 11 Gen Math | Week 1: Foundations of Measurement</title>
+    
+    <!-- MathJax for LaTeX rendering -->
+    <script>
+      MathJax = {
+        tex: {
+          inlineMath: [['$', '$'], ['\\(', '\\)']],
+          displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+          fontCache: 'global'
+        }
+      };
+    </script>
+    <script type="text/javascript" id="MathJax-script" async
+      src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+
+    <!-- Embedded CSS for Styling -->
+    <style>
+        :root {
+            --primary-color: #005A9C; /* A professional blue */
+            --secondary-color: #F7F9FC;
+            --accent-color: #4CAF50; /* Green for key concepts */
+            --text-color: #333;
+            --header-font: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+            --body-font: 'Georgia', 'Times New Roman', serif;
+        }
+
+        body {
+            font-family: var(--body-font);
+            line-height: 1.6;
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            display: flex;
+        }
+
+        #sidebar {
+            width: 220px;
+            background-color: var(--primary-color);
+            color: white;
+            position: fixed;
+            height: 100%;
+            padding-top: 20px;
+        }
+
+        #sidebar h2 {
+            text-align: center;
+            font-family: var(--header-font);
+            padding: 0 10px;
+        }
+
+        #sidebar ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        #sidebar ul li a {
+            display: block;
+            padding: 12px 20px;
+            text-decoration: none;
+            color: white;
+            font-family: var(--header-font);
+            transition: background-color 0.3s;
+        }
+
+        #sidebar ul li a:hover, #sidebar ul li a.active {
+            background-color: #004170;
+        }
+        
+        #main-content {
+            margin-left: 220px;
+            padding: 20px 40px;
+            width: calc(100% - 220px);
+        }
+
+        .day-section {
+            padding-top: 60px; /* Offset for fixed header if we had one */
+            margin-bottom: 50px;
+            border-bottom: 2px solid #ddd;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: var(--header-font);
+            color: var(--primary-color);
+        }
+        
+        h1 {
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 10px;
+        }
+        
+        h2.day-title {
+            background-color: var(--secondary-color);
+            padding: 15px;
+            border-left: 5px solid var(--primary-color);
+            margin-top: 0;
+        }
+
+        .box {
+            background-color: #ffffff;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .key-concept {
+            background-color: #E8F5E9; /* Light green */
+            border-left: 5px solid var(--accent-color);
+        }
+        
+        .example {
+            background-color: #E3F2FD; /* Light blue */
+            border-left: 5px solid #2196F3;
+        }
+
+        .exercise {
+            background-color: #FFF3E0; /* Light orange */
+            border-left: 5px solid #FF9800;
+        }
+        
+        .formula-box {
+            font-size: 1.2em;
+            text-align: center;
+            background-color: #f0f0f0;
+            padding: 15px;
+            border: 1px dashed #ccc;
+        }
+
+        details {
+            margin-top: 15px;
+            background-color: #f9f9f9;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+
+        summary {
+            font-weight: bold;
+            cursor: pointer;
+            padding: 10px;
+            background-color: #eee;
+            font-family: var(--header-font);
+        }
+        
+        .answer-content {
+            padding: 10px;
+            border-top: 1px solid #ddd;
+        }
+        
+        @media (max-width: 768px) {
+            body {
+                flex-direction: column;
+            }
+            #sidebar {
+                position: relative;
+                width: 100%;
+                height: auto;
+                padding-top: 0;
+            }
+            #sidebar h2 { font-size: 1.2em; }
+            #sidebar ul { display: flex; flex-wrap: wrap; justify-content: center; }
+            #sidebar ul li a { padding: 10px; }
+            #main-content {
+                margin-left: 0;
+                width: 100%;
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav id="sidebar">
+        <h2>Gen Math 11</h2>
+        <h3>Week 1: Foundations</h3>
+        <ul>
+            <li><a href="#day1">Day 1: The Language of Measurement</a></li>
+            <li><a href="#day2">Day 2: Conversions Across Systems</a></li>
+            <li><a href="#day3">Day 3: 2D Geometry of Polygons</a></li>
+            <li><a href="#day4">Day 4: Quiz & Circles</a></li>
+        </ul>
+    </nav>
+
+    <div id="main-content">
+        <h1>Week 1: Foundations of Measurement and Conversion</h1>
+        <p>Welcome to the second quarter of General Mathematics! This week, we will build the essential skills of measurement and conversion that will be the foundation for everything we do, from designing projects to understanding the world around us.</p>
+        
+        <!-- DAY 1 SECTION -->
+        <div id="day1" class="day-section">
+            <h2 class="day-title">Day 1: The Language of Measurement & Dimensional Analysis</h2>
+            <h3>Learning Objectives</h3>
+            <ul>
+                <li>Determine and apply the appropriate metric units for various contexts.</li>
+                <li>Estimate and measure lengths and distances.</li>
+                <li>Understand and use dimensional analysis to convert units within the metric system.</li>
+            </ul>
+
+            <h3>1. Choosing the Right Tool for the Job: Metric Units</h3>
+            <p>Imagine trying to measure the thickness of your phone using a ruler marked only in kilometers. It would be impossible! Choosing the right unit is the first and most important step in measurement.</p>
+            <p>The <strong>Metric System</strong> (or SI system) is a system of measurement based on powers of 10, which makes it very easy to convert between units. For length, the base unit is the <strong>meter (m)</strong>.</p>
+            
+            <div class="box key-concept">
+                <h4>Common Metric Prefixes for Length</h4>
+                <ul>
+                    <li><strong>Kilo- (k)</strong>: 1,000 times the base unit. 1 kilometer (km) = 1000 meters (m). Used for long distances, like between cities.</li>
+                    <li><strong>Centi- (c)</strong>: 1/100th of the base unit. 1 meter (m) = 100 centimeters (cm). Used for everyday objects, like the length of a notebook.</li>
+                    <li><strong>Milli- (m)</strong>: 1/1000th of the base unit. 1 meter (m) = 1000 millimeters (mm). Used for very small things, like the thickness of a coin.</li>
+                </ul>
+            </div>
+            
+            <h3>2. Introduction to Dimensional Analysis</h3>
+            <p>Instead of just memorizing "move the decimal point," we will use a powerful and foolproof method for converting units called <strong>Dimensional Analysis</strong> (or the Factor-Label Method). This method will work for simple conversions and even very complex ones later on.</p>
+
+            <div class="box key-concept">
+                <h4>The Core Idea of Dimensional Analysis</h4>
+                <p>The main idea is to multiply the original measurement by a <strong>conversion factor</strong>. A conversion factor is a fraction that is equal to 1.</p>
+                <p>For example, we know that <strong>1 meter = 100 centimeters</strong>. From this, we can create two conversion factors:</p>
+                $$ \frac{1 \text{ m}}{100 \text{ cm}} = 1 \quad \text{and} \quad \frac{100 \text{ cm}}{1 \text{ m}} = 1 $$
+                <p>Since multiplying any number by 1 doesn't change its value, we can use these fractions to change the units without changing the actual length.</p>
+                <h4>Steps for Dimensional Analysis:</h4>
+                <ol>
+                    <li>Start with the value you want to convert.</li>
+                    <li>Choose a conversion factor where the unit you want to <strong>get rid of</strong> is in the denominator (bottom) and the unit you want to <strong>end up with</strong> is in the numerator (top).</li>
+                    <li>Multiply. The old units will cancel out, leaving you with the desired units.</li>
+                </ol>
+            </div>
+            
+            <div class="box example">
+                <h4>Example 1: Converting meters to centimeters</h4>
+                <p><strong>Problem:</strong> A table is 2.5 meters long. How long is it in centimeters?</p>
+                <p><strong>Solution:</strong></p>
+                <ol>
+                    <li><strong>Start with what you have:</strong> $2.5 \text{ m}$</li>
+                    <li><strong>Choose the conversion factor:</strong> We want to get rid of 'm', so it must be on the bottom. We want 'cm', so it must be on top. We use $\frac{100 \text{ cm}}{1 \text{ m}}$.</li>
+                    <li><strong>Multiply and cancel units:</strong>
+                        $$ 2.5 \text{ m} \times \frac{100 \text{ cm}}{1 \text{ m}} $$
+                        The 'm' units cancel out:
+                        $$ 2.5 \ \cancel{\text{m}} \times \frac{100 \text{ cm}}{1 \ \cancel{\text{m}}} = (2.5 \times 100) \text{ cm} = 250 \text{ cm} $$
+                    </li>
+                </ol>
+                <p><strong>Answer:</strong> The table is 250 cm long.</p>
+            </div>
+
+            <div class="box example">
+                <h4>Example 2: Multi-step conversion</h4>
+                <p><strong>Problem:</strong> The distance from Manila City Hall to Quezon Memorial Circle is about 13 kilometers. How many millimeters is that?</p>
+                <p><strong>Solution:</strong> We can do this in steps: km $\rightarrow$ m $\rightarrow$ mm.</p>
+                <p><strong>Step 1: Kilometers to Meters</strong> (Conversion factor: $\frac{1000 \text{ m}}{1 \text{ km}}$)</p>
+                $$ 13 \text{ km} \times \frac{1000 \text{ m}}{1 \text{ km}} = 13,000 \text{ m} $$
+                <p><strong>Step 2: Meters to Millimeters</strong> (Conversion factor: $\frac{1000 \text{ mm}}{1 \text{ m}}$)</p>
+                $$ 13,000 \text{ m} \times \frac{1000 \text{ mm}}{1 \text{ m}} = 13,000,000 \text{ mm} $$
+                <p>Or, we can do it all in one line (chain conversion):</p>
+                $$ 13 \ \cancel{\text{km}} \times \frac{1000 \ \cancel{\text{m}}}{1 \ \cancel{\text{km}}} \times \frac{1000 \text{ mm}}{1 \ \cancel{\text{m}}} = 13,000,000 \text{ mm} $$
+                <p><strong>Answer:</strong> The distance is 13,000,000 mm.</p>
+            </div>
+
+            <div class="box exercise">
+                <h4>Day 1 Exercises</h4>
+                <p>Solve the following problems using dimensional analysis. Show your setup.</p>
+                <ol>
+                    <li>What is a more appropriate unit to measure the length of a grain of rice: meters or millimeters? Why?</li>
+                    <li>Your friend tells you their new phone is 15 cm long. Convert this length to millimeters.</li>
+                    <li>A standard basketball court is 28 meters long. Convert this to centimeters.</li>
+                    <li>The height of Mount Apo is approximately 2.95 kilometers. Convert its height to meters.</li>
+                    <li>Convert 3,450 centimeters into kilometers. (Hint: This will require more than one step!)</li>
+                </ol>
+                <details>
+                    <summary>Click to see answers</summary>
+                    <div class="answer-content">
+                        <ol>
+                            <li><strong>Millimeters.</strong> A grain of rice is very small. Using meters would result in a very small decimal (e.g., 0.007 m), which is harder to visualize and work with than 7 mm.</li>
+                            <li>Setup: $15 \text{ cm} \times \frac{10 \text{ mm}}{1 \text{ cm}}$. Answer: <strong>150 mm</strong>.</li>
+                            <li>Setup: $28 \text{ m} \times \frac{100 \text{ cm}}{1 \text{ m}}$. Answer: <strong>2,800 cm</strong>.</li>
+                            <li>Setup: $2.95 \text{ km} \times \frac{1000 \text{ m}}{1 \text{ km}}$. Answer: <strong>2,950 m</strong>.</li>
+                            <li>Setup: $3450 \ \cancel{\text{cm}} \times \frac{1 \ \cancel{\text{m}}}{100 \ \cancel{\text{cm}}} \times \frac{1 \text{ km}}{1000 \ \cancel{\text{m}}} = \frac{3450}{100 \times 1000} \text{ km}$. Answer: <strong>0.0345 km</strong>.</li>
+                        </ol>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- DAY 2 SECTION -->
+        <div id="day2" class="day-section">
+            <h2 class="day-title">Day 2: Conversions Across Systems</h2>
+            <h3>Learning Objectives</h3>
+            <ul>
+                <li>Apply dimensional analysis to convert between different systems (e.g., currency, compound units).</li>
+                <li>Solve problems involving the conversion of currencies.</li>
+                <li>Apply time and temperature conversions in various real-world scenarios.</li>
+            </ul>
+
+            <h3>1. Applying Dimensional Analysis to Currency</h3>
+            <p>Dimensional analysis isn't just for length! It works perfectly for converting money. The <strong>exchange rate</strong> is simply a conversion factor.</p>
+            
+            <div class="box example">
+                <h4>Example 1: US Dollars to Philippine Pesos</h4>
+                <p><strong>Problem:</strong> A new video game costs $59.99 USD. If the exchange rate is 1 USD = 58.50 PHP, how much does the game cost in pesos?</p>
+                <p><strong>Solution:</strong></p>
+                <ol>
+                    <li><strong>Start with what you have:</strong> $59.99 \text{ USD}$</li>
+                    <li><strong>Conversion factor:</strong> $\frac{58.50 \text{ PHP}}{1 \text{ USD}}$</li>
+                    <li><strong>Multiply and cancel:</strong>
+                        $$ 59.99 \ \cancel{\text{USD}} \times \frac{58.50 \text{ PHP}}{1 \ \cancel{\text{USD}}} = (59.99 \times 58.50) \text{ PHP} \approx 3509.42 \text{ PHP} $$
+                    </li>
+                </ol>
+                <p><strong>Answer:</strong> The game costs approximately <strong>₱3,509.42</strong>.</p>
+            </div>
+
+            <h3>2. Compound Unit Conversion</h3>
+            <p>Sometimes units are combined, like kilometers per hour (km/h). Dimensional analysis handles this easily by converting one unit at a time.</p>
+
+            <div class="box example">
+                <h4>Example 2: Converting Speed</h4>
+                <p><strong>Problem:</strong> A car is traveling at 80 km/h. What is its speed in meters per second (m/s)?</p>
+                <p><strong>Solution:</strong> We need to convert kilometers to meters AND hours to seconds.</p>
+                <p>Conversion factors needed:</p>
+                <ul>
+                    <li>$\frac{1000 \text{ m}}{1 \text{ km}}$ (to change km to m)</li>
+                    <li>$\frac{1 \text{ h}}{60 \text{ min}}$ and $\frac{1 \text{ min}}{60 \text{ s}}$ (to change hours to seconds)</li>
+                </ul>
+                <p><strong>Setup:</strong></p>
+                $$ \frac{80 \ \cancel{\text{km}}}{1 \ \cancel{\text{h}}} \times \frac{1000 \text{ m}}{1 \ \cancel{\text{km}}} \times \frac{1 \ \cancel{\text{h}}}{60 \ \cancel{\text{min}}} \times \frac{1 \ \cancel{\text{min}}}{60 \text{ s}} $$
+                <p>Now, we multiply all the numbers on top and divide by all the numbers on the bottom:</p>
+                $$ \frac{80 \times 1000}{60 \times 60} \frac{\text{m}}{\text{s}} = \frac{80000}{3600} \frac{\text{m}}{\text{s}} \approx 22.22 \text{ m/s} $$
+                <p><strong>Answer:</strong> The car's speed is approximately <strong>22.22 m/s</strong>.</p>
+            </div>
+            
+            <h3>3. Temperature Conversion: The Exception</h3>
+            <p>Temperature scales like Celsius (°C) and Fahrenheit (°F) have different zero points, so we can't use dimensional analysis. We must use specific formulas.</p>
+            
+            <div class="box formula-box">
+                <h4>Temperature Conversion Formulas</h4>
+                <p>From Celsius to Fahrenheit: $ F = \frac{9}{5}C + 32 $</p>
+                <p>From Fahrenheit to Celsius: $ C = \frac{5}{9}(F - 32) $</p>
+            </div>
+
+            <div class="box example">
+                <h4>Example 3: Temperature Conversion</h4>
+                <p><strong>Problem:</strong> A recipe from the USA says to bake a cake at 350°F. Your oven is in Celsius. What temperature should you set it to?</p>
+                <p><strong>Solution:</strong> We are converting from F to C, so we use the second formula.</p>
+                $$ C = \frac{5}{9}(F - 32) $$
+                $$ C = \frac{5}{9}(350 - 32) $$
+                $$ C = \frac{5}{9}(318) $$
+                $$ C \approx 176.7 \text{ °C} $$
+                <p><strong>Answer:</strong> You should set your oven to approximately <strong>177°C</strong>.</p>
+            </div>
+
+            <div class="box exercise">
+                <h4>Day 2 Exercises</h4>
+                <p>Solve the following problems.</p>
+                <ol>
+                    <li>A laptop is on sale for 45,000 Japanese Yen (JPY). If the exchange rate is 1 PHP = 2.75 JPY, what is the price in Philippine Pesos?</li>
+                    <li>A plane flies at a cruising speed of 550 miles per hour. If 1 mile is approximately 1.61 kilometers, what is the plane's speed in kilometers per hour?</li>
+                    <li>The normal human body temperature is 37°C. What is this in Fahrenheit?</li>
+                    <li>On a cold day in Baguio, the temperature drops to 15°C. A tourist from a country that uses Fahrenheit asks you how cold it is. What would you tell them?</li>
+                    <li>Water boils at 212°F. What is the boiling point of water in Celsius? (Check if you get the correct, well-known answer!)</li>
+                </ol>
+                 <details>
+                    <summary>Click to see answers</summary>
+                    <div class="answer-content">
+                        <ol>
+                            <li>Setup: $45000 \ \cancel{\text{JPY}} \times \frac{1 \text{ PHP}}{2.75 \ \cancel{\text{JPY}}}$. Answer: <strong>₱16,363.64</strong>.</li>
+                            <li>Setup: $\frac{550 \ \cancel{\text{miles}}}{1 \text{ hr}} \times \frac{1.61 \text{ km}}{1 \ \cancel{\text{mile}}}$. Answer: <strong>885.5 km/h</strong>.</li>
+                            <li>Formula: $F = \frac{9}{5}(37) + 32 = 66.6 + 32$. Answer: <strong>98.6°F</strong>.</li>
+                            <li>Formula: $F = \frac{9}{5}(15) + 32 = 27 + 32$. Answer: <strong>59°F</strong>.</li>
+                            <li>Formula: $C = \frac{5}{9}(212 - 32) = \frac{5}{9}(180)$. Answer: <strong>100°C</strong>.</li>
+                        </ol>
+                    </div>
+                </details>
+            </div>
+        </div>
+        
+        <!-- DAY 3 SECTION -->
+        <div id="day3" class="day-section">
+            <h2 class="day-title">Day 3: 2D Geometry of Polygons</h2>
+            <h3>Learning Objectives</h3>
+            <ul>
+                <li>Calculate the perimeter of squares, rectangles, and triangles.</li>
+                <li>Calculate the area of squares, rectangles, and triangles.</li>
+                <li>Solve problems involving composite shapes made from these polygons.</li>
+            </ul>
+
+            <h3>1. Key Concepts: Perimeter and Area</h3>
+            <div class="box key-concept">
+                <p><strong>Perimeter:</strong> The total distance <strong>around</strong> the outside of a 2D shape. Imagine walking along the edges of a field; the total distance you walk is the perimeter. It is measured in linear units (m, cm, etc.).</p>
+                <p><strong>Area:</strong> The amount of space <strong>inside</strong> a 2D shape. Imagine covering the field with grass; the amount of grass needed is the area. It is measured in square units (m², cm², etc.).</p>
+            </div>
+            
+            <h3>2. Squares and Rectangles</h3>
+            <div class="box formula-box">
+                <h4>Formulas</h4>
+                <p><strong>Rectangle</strong> (length $l$, width $w$):<br>Perimeter: $P = 2l + 2w$<br>Area: $A = l \times w$</p>
+                <p><strong>Square</strong> (side $s$):<br>Perimeter: $P = 4s$<br>Area: $A = s^2$</p>
+            </div>
+            
+            <div class="box example">
+                <h4>Example 1: Fencing a Rectangular Garden</h4>
+                <p><strong>Problem:</strong> A rectangular garden is 12 meters long and 5 meters wide. You want to put a fence around it and cover it with new soil.
+                <br>a) How much fencing material do you need? (Perimeter)
+                <br>b) How much area do you need to cover with soil? (Area)</p>
+                <p><strong>Solution:</strong></p>
+                <p>a) <strong>Perimeter:</strong><br>$P = 2l + 2w = 2(12 \text{ m}) + 2(5 \text{ m}) = 24 \text{ m} + 10 \text{ m} = 34 \text{ m}$</p>
+                <p>b) <strong>Area:</strong><br>$A = l \times w = 12 \text{ m} \times 5 \text{ m} = 60 \text{ m}^2$</p>
+                <p><strong>Answer:</strong> You need <strong>34 m</strong> of fencing and need to cover <strong>60 m²</strong> with soil.</p>
+            </div>
+
+            <h3>3. Triangles</h3>
+            <div class="box formula-box">
+                <h4>Formulas</h4>
+                <p><strong>Triangle</strong> (sides $a, b, c$; base $b$, height $h$):<br>Perimeter: $P = a + b + c$<br>Area: $A = \frac{1}{2} \times b \times h$</p>
+                <p><em>Important: The 'height' must be perpendicular (at a 90° angle) to the 'base'.</em></p>
+            </div>
+
+            <h3>4. Composite Shapes</h3>
+            <p>Many real-world objects are not perfect squares or triangles. They are often <strong>composite shapes</strong> made by combining simpler shapes. To find their area, we use a "divide and conquer" strategy.</p>
+            
+            <div class="box example">
+                <h4>Example 2: Area of an L-Shaped Room</h4>
+                <p><strong>Problem:</strong> Find the area of the L-shaped room shown below. All corners are right angles.</p>
+                <img src="https://i.imgur.com/8QzXy2A.png" alt="L-shaped room" style="max-width:300px;">
+                <p><strong>Solution:</strong></p>
+                <p><strong>Strategy:</strong> Split the shape into two simpler rectangles. We can split it horizontally or vertically.</p>
+                <p><strong>Method 1 (Vertical Split):</strong></p>
+                <ul>
+                    <li><strong>Rectangle A (left):</strong> 3 m wide, 10 m high. Area A = $3 \times 10 = 30 \text{ m}^2$.</li>
+                    <li><strong>Rectangle B (right):</strong> The width is $8 \text{ m} - 3 \text{ m} = 5 \text{ m}$. The height is 4 m. Area B = $5 \times 4 = 20 \text{ m}^2$.</li>
+                    <li><strong>Total Area</strong> = Area A + Area B = $30 + 20 = 50 \text{ m}^2$.</li>
+                </ul>
+                <p><strong>Method 2 (Horizontal Split):</strong></p>
+                <ul>
+                    <li><strong>Rectangle C (top):</strong> 8 m wide. The height is $10 \text{ m} - 4 \text{ m} = 6 \text{ m}$. Area C = $8 \times 6 = 48 \text{ m}^2$. Wait, that's not right. Let's re-check the diagram. The top rectangle would be 3m wide and 6m high (3x6=18). The bottom rectangle would be 8m wide and 4m high (8x4=32). Total: 18+32 = 50 m². My calculation was initially wrong, good to double check. 
+                    Let's re-state method 2 clearly.
+                    </li>
+                    <li><strong>Rectangle C (top):</strong> Width is 3m. Height is 10m - 4m = 6m. Area C = $3 \times 6 = 18 \text{ m}^2$.</li>
+                    <li><strong>Rectangle D (bottom):</strong> Width is 8m. Height is 4m. Area D = $8 \times 4 = 32 \text{ m}^2$.</li>
+                    <li><strong>Total Area</strong> = Area C + Area D = $18 + 32 = 50 \text{ m}^2$.</li>
+                </ul>
+                <p><strong>Answer:</strong> Both methods give the same total area of <strong>50 m²</strong>.</p>
+            </div>
+
+            <div class="box exercise">
+                <h4>Day 3 Exercises</h4>
+                <ol>
+                    <li>A square-shaped picture frame has a side length of 40 cm. What is its perimeter?</li>
+                    <li>Find the area of a triangle with a base of 15 cm and a height of 8 cm.</li>
+                    <li>Draw two <strong>different</strong> rectangles that both have an area of 36 sq. cm. What are their perimeters? Does the shape of the rectangle affect its perimeter?</li>
+                    <li>Find the perimeter and area of the composite shape below.
+                    <br><img src="https://i.imgur.com/u5jJt1b.png" alt="Composite shape" style="max-width:350px;">
+                    </li>
+                </ol>
+                <details>
+                    <summary>Click to see answers</summary>
+                    <div class="answer-content">
+                        <ol>
+                            <li>$P = 4s = 4(40 \text{ cm}) = \textbf{160 cm}$.</li>
+                            <li>$A = \frac{1}{2}bh = \frac{1}{2}(15 \text{ cm})(8 \text{ cm}) = \textbf{60 cm}^2$.</li>
+                            <li>Possible answers: A 6 cm by 6 cm square (Area = 36, Perimeter = 24 cm). A 9 cm by 4 cm rectangle (Area = 36, Perimeter = 26 cm). A 12 cm by 3 cm rectangle (Area = 36, Perimeter = 30 cm). Yes, for a fixed area, a long, thin rectangle has a larger perimeter than a square-like one.</li>
+                            <li><strong>Perimeter:</strong> Add up all sides: $10+12+4+5+6+7 = \textbf{44 m}$.
+                            <br><strong>Area:</strong> Split into two rectangles.
+                            <br>Top rectangle: $7 \times 6 = 42 \text{ m}^2$.
+                            <br>Bottom rectangle: $12 \times 4 = 48 \text{ m}^2$.
+                            <br>Total Area = $42 + 48 = \textbf{90 m}^2$.
+                            </li>
+                        </ol>
+                    </div>
+                </details>
+            </div>
+        </div>
+        
+        <!-- DAY 4 SECTION -->
+        <div id="day4" class="day-section">
+            <h2 class="day-title">Day 4: Self-Check Quiz & Introduction to Circles</h2>
+            <h3>Learning Objectives</h3>
+            <ul>
+                <li>Assess understanding of unit conversion (length, currency, temperature).</li>
+                <li>Define radius, diameter, circumference, and Pi ($\pi$).</li>
+                <li>Calculate the circumference and area of circles.</li>
+            </ul>
+
+            <h3>Part 1: Self-Check Quiz</h3>
+            <div class="box exercise">
+                <h4>Quiz on Day 1 & 2 Concepts</h4>
+                <p>Test your knowledge! Try to answer these without looking back at the notes.</p>
+                <ol>
+                    <li>Convert 5.2 kilometers to centimeters using dimensional analysis.</li>
+                    <li>A world-class sprinter can run 100 meters in about 10 seconds. What is their average speed in kilometers per hour?</li>
+                    <li>You are buying a book online that costs $15 USD. The exchange rate is 1 USD = 58.70 PHP. What is the book's price in pesos?</li>
+                    <li>Manila's average high temperature in May is 34°C. What is this in Fahrenheit?</li>
+                    <li>An ice cream needs to be stored at 0°F. What temperature is this in Celsius? (Round to one decimal place)</li>
+                </ol>
+                <details>
+                    <summary>Click to see answers</summary>
+                    <div class="answer-content">
+                        <ol>
+                            <li>$5.2 \ \cancel{\text{km}} \times \frac{1000 \ \cancel{\text{m}}}{1 \ \cancel{\text{km}}} \times \frac{100 \text{ cm}}{1 \ \cancel{\text{m}}} = \textbf{520,000 cm}$.</li>
+                            <li>$\frac{100 \ \cancel{\text{m}}}{10 \ \cancel{\text{s}}} \times \frac{1 \text{ km}}{1000 \ \cancel{\text{m}}} \times \frac{60 \ \cancel{\text{s}}}{1 \ \cancel{\text{min}}} \times \frac{60 \ \cancel{\text{min}}}{1 \text{ hr}} = \frac{100 \times 60 \times 60}{10 \times 1000} \frac{\text{km}}{\text{hr}} = \textbf{36 km/h}$.</li>
+                            <li>$15 \ \cancel{\text{USD}} \times \frac{58.70 \text{ PHP}}{1 \ \cancel{\text{USD}}} = \textbf{₱880.50}$.</li>
+                            <li>$F = \frac{9}{5}(34) + 32 = 61.2 + 32 = \textbf{93.2°F}$.</li>
+                            <li>$C = \frac{5}{9}(0 - 32) = \frac{5}{9}(-32) \approx \textbf{-17.8°C}$.</li>
+                        </ol>
+                    </div>
+                </details>
+            </div>
+
+            <h3>Part 2: Circles</h3>
+            <p>Circles are unique shapes found everywhere, from car tires to pizzas. Measuring them requires a special number.</p>
+
+            <div class="box key-concept">
+                <h4>Key Terms for Circles</h4>
+                <ul>
+                    <li><strong>Radius (r):</strong> The distance from the center of the circle to any point on its edge.</li>
+                    <li><strong>Diameter (d):</strong> The distance across the circle, passing through the center. It is always twice the radius ($d = 2r$).</li>
+                    <li><strong>Circumference (C):</strong> The perimeter of a circle; the distance around it.</li>
+                    <li><strong>Pi ($\pi$):</strong> A special irrational number. It is the ratio of any circle's circumference to its diameter. We use the approximation $\pi \approx 3.14159$.</li>
+                </ul>
+            </div>
+
+            <div class="box formula-box">
+                <h4>Formulas for Circles</h4>
+                <p>Circumference: $C = 2 \pi r$  or  $C = \pi d$</p>
+                <p>Area: $A = \pi r^2$</p>
+            </div>
+
+            <div class="box example">
+                <h4>Example 1: Area of a Pizza</h4>
+                <p><strong>Problem:</strong> A "12-inch" pizza has a diameter of 12 inches.
+                <br>a) What is its circumference?
+                <br>b) What is its total area?</p>
+                <p><strong>Solution:</strong></p>
+                <p>First, find the radius. If the diameter $d = 12$ inches, then the radius $r = d/2 = 6$ inches.</p>
+                <p>a) <strong>Circumference:</strong><br>$C = \pi d = \pi(12 \text{ in}) \approx 37.7 \text{ inches}$</p>
+                <p>b) <strong>Area:</strong><br>$A = \pi r^2 = \pi(6 \text{ in})^2 = \pi(36 \text{ in}^2) \approx 113.1 \text{ square inches}$</p>
+                <p><strong>Answer:</strong> The pizza has a circumference of about <strong>37.7 inches</strong> and an area of about <strong>113.1 square inches</strong>.</p>
+            </div>
+
+            <div class="box exercise">
+                <h4>Day 4 Exercises</h4>
+                <ol>
+                    <li>The radius of a car tire is 35 cm. How far does the car travel in one full rotation of the tire? (Hint: This is the circumference).</li>
+                    <li>A circular garden has a radius of 5 meters. What is the area available for planting?</li>
+                    <li>A circular table has a measured circumference of 471 cm. What is its diameter? (Hint: Rearrange the circumference formula to solve for $d$).</li>
+                    <li>You have two pizzas. One is a 10-inch round pizza (diameter=10). The other is a 9-inch by 9-inch square pizza. Which one has more area?</li>
+                </ol>
+                <details>
+                    <summary>Click to see answers</summary>
+                    <div class="answer-content">
+                        <ol>
+                            <li>$C = 2 \pi r = 2 \pi (35 \text{ cm}) \approx \textbf{219.9 cm}$.</li>
+                            <li>$A = \pi r^2 = \pi (5 \text{ m})^2 = 25\pi \text{ m}^2 \approx \textbf{78.5 m}^2$.</li>
+                            <li>Since $C = \pi d$, then $d = C/\pi$. So, $d = 471 \text{ cm} / \pi \approx \textbf{150 cm}$.</li>
+                            <li><strong>Round Pizza:</strong> Radius = 5 inches. Area = $\pi(5)^2 = 25\pi \approx 78.5$ square inches.
+                            <br><strong>Square Pizza:</strong> Area = $s^2 = 9 \times 9 = 81$ square inches.
+                            <br><strong>Answer:</strong> The <strong>square pizza</strong> has slightly more area.
+                            </li>
+                        </ol>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <p style="text-align:center; margin-top: 40px; font-style: italic;">End of Week 1 Module. Great work!</p>
+    </div>
+
+</body>
+</html>
